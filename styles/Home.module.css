@@ -1,0 +1,12 @@
+.botao {
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background-color:#0070f3;
+  color:white;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:500;
+  transition: all 0.2s ease-in-out;
+}
+.botao:hover { background-color:#005bb5; transform: translateY(-2px); }
